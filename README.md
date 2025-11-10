@@ -33,9 +33,7 @@
 - [Deployment](#-deployment)
 - [Troubleshooting](#-troubleshooting)
 - [Contributing](#-contributing)
-- [License](#-license)
-- [Author](#-author)
-- [Acknowledgments](#-acknowledgments)
+
 
 ## 🌟 Overview
 
@@ -824,10 +822,6 @@ git push origin feature/amazing-feature
 5. Submit a pull request
 6. Address review feedback
 
-## 📄 License
-
-This project is licensed under the ISC License - see below for details:
-
 ```
 ISC License
 
@@ -845,28 +839,6 @@ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
-
-## 👤 Author
-
-**Anjali**
-
-- GitHub: [@yourgithub](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourusername)
-- Email: your.email@example.com
-
-## 🙏 Acknowledgments
-
-- **Original Inspiration:** Modern chat applications like WhatsApp and Slack
-- **Learning Resources:**
-  - [MERN Stack Tutorial](https://www.mongodb.com/mern-stack)
-  - [Socket.io Documentation](https://socket.io/docs/)
-  - [Chakra UI Components](https://chakra-ui.com/)
-  - [JWT Authentication Guide](https://jwt.io/introduction)
-
-- **Special Thanks:**
-  - The open-source community
-  - Contributors and testers
-  - Tutorial creators and educators
 
 ## 📊 Project Status
 
@@ -891,13 +863,7 @@ Current Version: **1.0.0**
 - User blocking
 - Push notifications
 
-## 📞 Support
 
-For support, please:
-1. Check the [Troubleshooting](#-troubleshooting) section
-2. Search existing [GitHub Issues](https://github.com/yourusername/talkative-chat-app/issues)
-3. Create a new issue with detailed information
-4. Contact the author via email
 
 ---
 
